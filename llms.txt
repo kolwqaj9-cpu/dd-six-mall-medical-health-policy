@@ -1,0 +1,28 @@
+# Medical & Health Policy Mall - Determination Data Six-Factor Malls
+
+> Organizational healthcare identifiers, pharmaceutical facility and chemical-safety ledgers for health-policy research.
+
+- Cabinets: 916
+- Mapped SKUs: 17
+- Built: 2027-01-01T11:35:19Z
+- Catalog JSON: https://determinationdata.com/six-malls/medical_health_policy/catalog.json
+- Sitemap: https://determinationdata.com/six-malls/medical_health_policy/sitemap.xml
+
+## SKUs
+- DD-USNY-HEALTHCARENPIC-NPI-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USNY-HEALTHCARENPIC-NPI-149&gate=certificate&src=mall_medical_health_policy
+- DD-USFED-HEALTHCARENPIC-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-HEALTHCARENPIC-149&gate=certificate&src=mall_medical_health_policy
+- DD-USCA-HEALTHCARENPIC-NPI-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USCA-HEALTHCARENPIC-NPI-149&gate=certificate&src=mall_medical_health_policy
+- DD-USFED-PHARMAFDAGMP-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-PHARMAFDAGMP-149&gate=certificate&src=mall_medical_health_policy
+- DD-USFED-ENVRCRANPDES-EPAFRS-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-ENVRCRANPDES-EPAFRS-149&gate=certificate&src=mall_medical_health_policy
+- DD-GB-FOODAGRIFACILI-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-FOODAGRIFACILI-149&gate=certificate&src=mall_medical_health_policy
+- DD-USFED-FOODAGRIFACILI-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-FOODAGRIFACILI-149&gate=certificate&src=mall_medical_health_policy
+- DD-USFED-ENFORCEMENTPEN-EPAFRS-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USFED-ENFORCEMENTPEN-EPAFRS-149&gate=certificate&src=mall_medical_health_policy
+- DD-CA-LICENSEREGISTR-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-CA-LICENSEREGISTR-149&gate=certificate&src=mall_medical_health_policy
+- DD-GB-LICENSEREGISTR-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-LICENSEREGISTR-149&gate=certificate&src=mall_medical_health_policy
+- DD-GLOBAL-ENFORCEMENTPEN-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENFORCEMENTPEN-149&gate=certificate&src=mall_medical_health_policy
+- DD-GB-WASTEPERMITENF-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-WASTEPERMITENF-149&gate=certificate&src=mall_medical_health_policy
+- DD-EU-WASTEPERMITENF-149 (56 cabinets): https://determinationdata.com/checkout/mor?sku=DD-EU-WASTEPERMITENF-149&gate=certificate&src=mall_medical_health_policy
+- DD-EU-CHEMICALSSEVES-149 (53 cabinets): https://determinationdata.com/checkout/mor?sku=DD-EU-CHEMICALSSEVES-149&gate=certificate&src=mall_medical_health_policy
+- DD-GLOBAL-REGISTRYFILING-149 (46 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-REGISTRYFILING-149&gate=certificate&src=mall_medical_health_policy
+- DD-USCA-CHEMICALSSEVES-149 (45 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USCA-CHEMICALSSEVES-149&gate=certificate&src=mall_medical_health_policy
+- DD-GB-REGISTRYFILING-LIMITED-149 (44 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-REGISTRYFILING-LIMITED-149&gate=certificate&src=mall_medical_health_policy
