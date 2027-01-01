@@ -36,3 +36,6 @@
 
 - DD-EU-PHARMAFDAGMP-E2P-149 (295 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-EU-PHARMAFDAGMP-E2P-149&gate=certificate&src=mall_medical_health_policy
 - DD-USNC-PHARMAFDAGMP-REC-149 (2454 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USNC-PHARMAFDAGMP-REC-149&gate=certificate&src=mall_medical_health_policy
+
+- DD-EU-CHEMICALSSEVES-E2P-149 (223 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-EU-CHEMICALSSEVES-E2P-149&gate=certificate&src=mall_medical_health_policy
+- DD-USFED-HEALTHCARENPIC-REC-149 (33625 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USFED-HEALTHCARENPIC-REC-149&gate=certificate&src=mall_medical_health_policy
