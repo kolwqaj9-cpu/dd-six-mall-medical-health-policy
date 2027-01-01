@@ -2,7 +2,7 @@
  "circle": "medical_health_policy",
  "name": "Medical & Health Policy Mall",
  "built_utc": "2027-01-01T11:35:19Z",
- "cabinets_total": 936,
+ "cabinets_total": 940,
  "skus": [
   [
    "DD-USNY-HEALTHCARENPIC-NPI-149",
@@ -102,6 +102,10 @@
   ],
   [
    "DD-USNY-HEALTHCARENPIC-REC-149",
+   4
+  ],
+  [
+   "DD-USFED-PHARMAFDAGMP-REC-149",
    4
   ]
  ],
@@ -10232,6 +10236,14 @@
    "skus_key": "DD-USNY-HEALTHCARENPIC-REC-149",
    "skus_added": [
     "DD-USNY-HEALTHCARENPIC-REC-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T17:57:51Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USFED-PHARMAFDAGMP-REC-149",
+   "skus_added": [
+    "DD-USFED-PHARMAFDAGMP-REC-149"
    ]
   }
  ]
