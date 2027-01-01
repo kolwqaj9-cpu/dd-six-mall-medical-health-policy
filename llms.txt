@@ -31,3 +31,5 @@
 - DD-GLOBAL-PHARMAFDAGMP-LLC-149 (3576 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-PHARMAFDAGMP-LLC-149&gate=certificate&src=mall_medical_health_policy
 
 - DD-USAZ-PHARMAFDAGMP-REC-149 (1187 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USAZ-PHARMAFDAGMP-REC-149&gate=certificate&src=mall_medical_health_policy
+
+- DD-USPA-PHARMAFDAGMP-REC-149 (2825 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USPA-PHARMAFDAGMP-REC-149&gate=certificate&src=mall_medical_health_policy
