@@ -33,3 +33,6 @@
 - DD-USAZ-PHARMAFDAGMP-REC-149 (1187 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USAZ-PHARMAFDAGMP-REC-149&gate=certificate&src=mall_medical_health_policy
 
 - DD-USPA-PHARMAFDAGMP-REC-149 (2825 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USPA-PHARMAFDAGMP-REC-149&gate=certificate&src=mall_medical_health_policy
+
+- DD-EU-PHARMAFDAGMP-E2P-149 (295 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-EU-PHARMAFDAGMP-E2P-149&gate=certificate&src=mall_medical_health_policy
+- DD-USNC-PHARMAFDAGMP-REC-149 (2454 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USNC-PHARMAFDAGMP-REC-149&gate=certificate&src=mall_medical_health_policy
