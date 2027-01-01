@@ -83,6 +83,14 @@
   [
    "DD-USPA-PHARMAFDAGMP-REC-149",
    4
+  ],
+  [
+   "DD-EU-PHARMAFDAGMP-E2P-149",
+   4
+  ],
+  [
+   "DD-USNC-PHARMAFDAGMP-REC-149",
+   4
   ]
  ],
  "cabinets": [
@@ -10186,6 +10194,15 @@
    "skus_key": "DD-USPA-PHARMAFDAGMP-REC-149",
    "skus_added": [
     "DD-USPA-PHARMAFDAGMP-REC-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T17:29:51Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-EU-PHARMAFDAGMP-E2P-149,DD-USNC-PHARMAFDAGMP-REC-149",
+   "skus_added": [
+    "DD-EU-PHARMAFDAGMP-E2P-149",
+    "DD-USNC-PHARMAFDAGMP-REC-149"
    ]
   }
  ]
