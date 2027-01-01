@@ -79,6 +79,10 @@
   [
    "DD-USAZ-PHARMAFDAGMP-REC-149",
    4
+  ],
+  [
+   "DD-USPA-PHARMAFDAGMP-REC-149",
+   4
   ]
  ],
  "cabinets": [
@@ -10174,6 +10178,14 @@
    "skus_key": "DD-USAZ-PHARMAFDAGMP-REC-149",
    "skus_added": [
     "DD-USAZ-PHARMAFDAGMP-REC-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T17:23:26Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USPA-PHARMAFDAGMP-REC-149",
+   "skus_added": [
+    "DD-USPA-PHARMAFDAGMP-REC-149"
    ]
   }
  ]
