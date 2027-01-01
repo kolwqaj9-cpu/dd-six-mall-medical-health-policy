@@ -26,3 +26,8 @@
 - DD-GLOBAL-REGISTRYFILING-149 (46 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-REGISTRYFILING-149&gate=certificate&src=mall_medical_health_policy
 - DD-USCA-CHEMICALSSEVES-149 (45 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USCA-CHEMICALSSEVES-149&gate=certificate&src=mall_medical_health_policy
 - DD-GB-REGISTRYFILING-LIMITED-149 (44 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-REGISTRYFILING-LIMITED-149&gate=certificate&src=mall_medical_health_policy
+
+## Dual-Gear Increment 2027-01-01
+- DD-GLOBAL-PHARMAFDAGMP-LLC-149 (3576 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-PHARMAFDAGMP-LLC-149&gate=certificate&src=mall_medical_health_policy
+
+- DD-USAZ-PHARMAFDAGMP-REC-149 (1187 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USAZ-PHARMAFDAGMP-REC-149&gate=certificate&src=mall_medical_health_policy
