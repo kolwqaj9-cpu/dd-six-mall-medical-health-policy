@@ -143,6 +143,10 @@
   [
    "DD-USCA-CHEMICALSSEVES-INV-149",
    4
+  ],
+  [
+   "DD-USNY-HEALTHCARENPIC-E2P5-149",
+   4
   ]
  ],
  "cabinets": [
@@ -10345,6 +10349,14 @@
    "skus_added": [
     "DD-USNY-HEALTHCARENPIC-E2P4-149",
     "DD-USCA-CHEMICALSSEVES-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T05:52:35Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USNY-HEALTHCARENPIC-E2P5-149",
+   "skus_added": [
+    "DD-USNY-HEALTHCARENPIC-E2P5-149"
    ]
   }
  ]
