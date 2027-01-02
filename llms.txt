@@ -43,3 +43,5 @@
 - DD-USNY-HEALTHCARENPIC-REC-149 (37445 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USNY-HEALTHCARENPIC-REC-149&gate=certificate&src=mall_medical_health_policy
 
 - DD-USFED-PHARMAFDAGMP-REC-149 (131116 entities, op CROSS_REGISTER_KEY_RECONCILIATION): https://determinationdata.com/checkout/mor?sku=DD-USFED-PHARMAFDAGMP-REC-149&gate=certificate&src=mall_medical_health_policy
+
+- DD-USCO-PHARMAFDAGMP-INV-149 (880 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USCO-PHARMAFDAGMP-INV-149&gate=certificate&src=mall_medical_health_policy
