@@ -147,6 +147,10 @@
   [
    "DD-USNY-HEALTHCARENPIC-E2P5-149",
    4
+  ],
+  [
+   "DD-USNY-HEALTHCARENPIC-E2P6-149",
+   4
   ]
  ],
  "cabinets": [
@@ -10357,6 +10361,14 @@
    "skus_key": "DD-USNY-HEALTHCARENPIC-E2P5-149",
    "skus_added": [
     "DD-USNY-HEALTHCARENPIC-E2P5-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T06:00:25Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USNY-HEALTHCARENPIC-E2P6-149",
+   "skus_added": [
+    "DD-USNY-HEALTHCARENPIC-E2P6-149"
    ]
   }
  ]
