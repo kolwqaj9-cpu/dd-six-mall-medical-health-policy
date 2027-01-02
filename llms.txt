@@ -60,3 +60,5 @@
 
 - DD-USNY-HEALTHCARENPIC-E2P4-149 (700 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USNY-HEALTHCARENPIC-E2P4-149&gate=certificate&src=dg2_medical_health_policy_E2P&cid=6D%7CUS_NY%7Chealthcare_npi_ccn%7Cformal_z3_highs%7CDataverse_DDI%7Cclo_legal%7Cmedical_health_policy%7CD7%3DANNU
 - DD-USCA-CHEMICALSSEVES-INV-149 (340 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USCA-CHEMICALSSEVES-INV-149&gate=certificate&src=dg2_medical_health_policy_INV&cid=6D%7CUS_CA%7Cchemicals_seveso%7Cformal_z3_highs%7CDataverse_DDI%7Cclo_legal%7Cmedical_health_policy%7CD7%3DBID_
+
+- DD-USNY-HEALTHCARENPIC-E2P5-149 (700 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USNY-HEALTHCARENPIC-E2P5-149&gate=certificate&src=dg2_medical_health_policy_E2P&cid=6D%7CUS_NY%7Chealthcare_npi_ccn%7Cformal_z3_highs%7CDataverse_DDI%7Cclo_legal%7Cmedical_health_policy%7CD7%3DANNU
