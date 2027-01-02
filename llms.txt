@@ -47,3 +47,5 @@
 - DD-USCO-PHARMAFDAGMP-INV-149 (880 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USCO-PHARMAFDAGMP-INV-149&gate=certificate&src=mall_medical_health_policy
 
 - DD-USFED-PHARMAFDAGMP-E2P-149 (4935 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USFED-PHARMAFDAGMP-E2P-149&gate=certificate&src=dg2_medical_health_policy_E2P&cid=6D%7CUS_FED%7Cpharma_fda_gmp%7Cformal_z3_highs%7CDataverse_DDI%7Cclo_legal%7Cmedical_health_policy
+
+- DD-USVA-PHARMAFDAGMP-INV-149 (253 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USVA-PHARMAFDAGMP-INV-149&gate=certificate&src=dg2_medical_health_policy_INV&cid=6D%7CUS_FED%7Cpharma_fda_gmp%7Cformal_z3_highs%7CDataverse_DDI%7Cclo_legal%7Cmedical_health_policy
