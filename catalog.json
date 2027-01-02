@@ -2,7 +2,7 @@
  "circle": "medical_health_policy",
  "name": "Medical & Health Policy Mall",
  "built_utc": "2027-01-01T11:35:19Z",
- "cabinets_total": 948,
+ "cabinets_total": 952,
  "skus": [
   [
    "DD-USNY-HEALTHCARENPIC-NPI-149",
@@ -130,6 +130,18 @@
   ],
   [
    "DD-USNY-HEALTHCARENPIC-E2P2-149",
+   4
+  ],
+  [
+   "DD-USNY-HEALTHCARENPIC-E2P3-149",
+   4
+  ],
+  [
+   "DD-USNY-HEALTHCARENPIC-E2P4-149",
+   4
+  ],
+  [
+   "DD-USCA-CHEMICALSSEVES-INV-149",
    4
   ]
  ],
@@ -10316,6 +10328,23 @@
    "skus_key": "DD-USNY-HEALTHCARENPIC-E2P2-149",
    "skus_added": [
     "DD-USNY-HEALTHCARENPIC-E2P2-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T05:39:31Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USNY-HEALTHCARENPIC-E2P3-149",
+   "skus_added": [
+    "DD-USNY-HEALTHCARENPIC-E2P3-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T05:45:52Z",
+   "cabinets_added": 8,
+   "skus_key": "DD-USCA-CHEMICALSSEVES-INV-149,DD-USNY-HEALTHCARENPIC-E2P4-149",
+   "skus_added": [
+    "DD-USNY-HEALTHCARENPIC-E2P4-149",
+    "DD-USCA-CHEMICALSSEVES-INV-149"
    ]
   }
  ]
