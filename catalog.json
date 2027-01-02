@@ -115,6 +115,10 @@
   [
    "DD-USFED-PHARMAFDAGMP-E2P-149",
    4
+  ],
+  [
+   "DD-USVA-PHARMAFDAGMP-INV-149",
+   4
   ]
  ],
  "cabinets": [
@@ -10268,6 +10272,14 @@
    "skus_key": "DD-USFED-PHARMAFDAGMP-E2P-149",
    "skus_added": [
     "DD-USFED-PHARMAFDAGMP-E2P-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T02:34:48Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USVA-PHARMAFDAGMP-INV-149",
+   "skus_added": [
+    "DD-USVA-PHARMAFDAGMP-INV-149"
    ]
   }
  ]
