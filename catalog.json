@@ -2,7 +2,7 @@
  "circle": "medical_health_policy",
  "name": "Medical & Health Policy Mall",
  "built_utc": "2027-01-01T11:35:19Z",
- "cabinets_total": 940,
+ "cabinets_total": 948,
  "skus": [
   [
    "DD-USNY-HEALTHCARENPIC-NPI-149",
@@ -118,6 +118,18 @@
   ],
   [
    "DD-USVA-PHARMAFDAGMP-INV-149",
+   4
+  ],
+  [
+   "DD-USFED-HEALTHCARENPIC-E2P-149",
+   4
+  ],
+  [
+   "DD-USFED-HEALTHCARENPIC-INV-149",
+   4
+  ],
+  [
+   "DD-USNY-HEALTHCARENPIC-E2P2-149",
    4
   ]
  ],
@@ -10280,6 +10292,30 @@
    "skus_key": "DD-USVA-PHARMAFDAGMP-INV-149",
    "skus_added": [
     "DD-USVA-PHARMAFDAGMP-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T03:15:54Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USFED-HEALTHCARENPIC-E2P-149",
+   "skus_added": [
+    "DD-USFED-HEALTHCARENPIC-E2P-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T04:15:47Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USFED-HEALTHCARENPIC-INV-149",
+   "skus_added": [
+    "DD-USFED-HEALTHCARENPIC-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T05:29:54Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USNY-HEALTHCARENPIC-E2P2-149",
+   "skus_added": [
+    "DD-USNY-HEALTHCARENPIC-E2P2-149"
    ]
   }
  ]
